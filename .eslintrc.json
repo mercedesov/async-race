@@ -1,0 +1,17 @@
+
+{
+  "env": { "browser": true, "es2021": true },
+  "extends": ["airbnb", "airbnb/hooks", "plugin:@typescript-eslint/recommended", "prettier"],
+  "parser": "@typescript-eslint/parser",
+  "parserOptions": { "ecmaFeatures": { "jsx": true }, "ecmaVersion": "latest", "sourceType": "module" },
+  "plugins": ["@typescript-eslint"],
+  "rules": {
+    "import/extensions": ["error", "ignorePackages", { "ts": "never", "tsx": "never" }],
+    "react/jsx-filename-extension": [1, { "extensions": [".tsx"] }],
+    "react/function-component-definition": [2, { "namedComponents": "arrow-function" }],
+    "max-lines-per-function": ["error", 40],
+    "no-magic-numbers": ["error", { "ignore": [0, 1, 7, 10], "ignoreArrayIndexes": true, "enforceConst": true, "detectObjects": false }],
+    "@typescript-eslint/no-explicit-any": "error"
+  },
+  "settings": { "import/resolver": { "typescript": {} } }
+}
